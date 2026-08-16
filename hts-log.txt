@@ -1,0 +1,13 @@
+HTTrack3.49-21 launched on Sat, 15 Aug 2026 11:23:48 at https://farahrosic.com/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack; +https://www.httrack.com/)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://farahrosic.com/ -O1 "C:\My Web Sites\farah" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+11:24:48	Error: 	"Not Found" (404) at link https://farahrosic.com/"https://www.instagram.com/p/B8Rew0Gp5TO/embed/"></iframe>" (from https://farahrosic.com/)
+11:24:49	Error: 	"Not Found" (404) at link https://farahrosic.com/resources (from https://farahrosic.com/)
+
+HTTrack Website Copier/3.49-21 mirror complete in 1 minutes 2 seconds : 105 links scanned, 102 files written (20851440 bytes overall) [15860704 bytes received at 255817 bytes/sec], 6859223 bytes transferred using HTTP compression in 34 files, ratio 23%, 2.0 requests per connection
+(2 errors, 0 warnings, 0 messages)
